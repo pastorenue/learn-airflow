@@ -1,0 +1,3 @@
+{"timestamp":"2025-08-08T00:10:17.628681","level":"info","event":"Filling up the DagBag from /Users/emmanuelpastor/PersonalRepo/airflow/airflow-project/dags/event_sourcing_analytics_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-08T00:10:48.471653","level":"info","event":"Filling up the DagBag from /Users/emmanuelpastor/PersonalRepo/airflow/airflow-project/dags/event_sourcing_analytics_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-08-08T00:22:32.873035","level":"info","event":"Filling up the DagBag from /Users/emmanuelpastor/PersonalRepo/airflow/airflow-project/dags/event_sourcing_analytics_dag.py","logger":"airflow.models.dagbag.DagBag"}
